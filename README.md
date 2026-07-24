@@ -21,19 +21,19 @@ The dashboard helps hospitals analyze patient information, billing revenue, insu
 
 ## 🏠 Main Dashboard
 
-<img src="Screenshots/Patient_Analysis.png" width="100%">
+<img src="./Patient_Analysis.png" width="100%">
 
 ---
 
 ## 💰 Billing Analysis Dashboard
 
-<img src="Screenshots/Billing_Analysis.png" width="100%">
+<img src="./Billing_Analysis.png" width="100%">
 
 ---
 
 ## 👨‍⚕️ Patient Details Dashboard
 
-<img src="Screenshots/Patient_Details.png" width="100%">
+<img src="./Patient_Details.png" width="100%">
 
 ---
 
